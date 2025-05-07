@@ -1,0 +1,144 @@
+# Ghazal Store E-commerce App Documentation
+
+## Project Overview
+This is a React Native e-commerce application that allows users to browse products, add them to favorites, manage a shopping cart, and search for specific items.
+
+## App Structure
+
+### 1. Navigation Structure
+- SplashScreen: Initial welcome screen with background image
+- Main Navigation (BottomTabNavigator):
+  - Home Tab: Displays products and categories
+  - Favorites Tab: Shows saved favorite items
+  - Cart Tab: Displays items added to cart
+- Additional Screens:
+  - ProductDetails: Shows detailed product information
+  - Search: Allows users to search for products
+
+### 2. Context Providers
+- FavoritesProvider: Manages favorite items state
+- CartProvider: Manages shopping cart state and calculations
+
+### 3. Screen Details
+
+#### SplashScreen (screens/SplashScreen.js)
+- Displays welcome message with background image from API
+- Features:
+  - Full-screen background image
+  - Welcome text: "Welcome to GemStore!"
+  - Subtitle: "The home for a fashionista"
+  - "Get Started" button
+  - No header shown
+  - Navigates to Home on button press
+
+#### HomeScreen (screens/HomeScreen.js)
+- Main product browsing interface
+- Features:
+  - Categories section
+  - Featured products (horizontal scroll)
+  - All products grid view
+  - Show All/Show Less toggle
+  - Custom header with store name
+
+#### FavoritesScreen (screens/FavoritesScreen.js)
+- Displays saved favorite items
+- Features:
+  - List of favorite products
+  - Remove from favorites option
+  - Badge count in tab bar
+
+#### CartScreen (screens/CartScreen.js)
+- Shopping cart management
+- Features:
+  - List of cart items
+  - Quantity controls
+  - Price calculations
+  - Remove items
+  - Total amount display
+  - Checkout button
+  - Badge count in tab bar
+
+#### ProductDetailsScreen (screens/ProductDetailsScreen.js)
+- Detailed product view
+- Features:
+  - Product images
+  - Price and description
+  - Add to cart button
+  - Add to favorites button
+
+#### SearchScreen (screens/SearchScreen.js)
+- Product search functionality
+- Features:
+  - Search input
+  - Real-time results
+  - Product cards display
+
+### 4. Components
+
+#### ProductCard (components/ProductCard.js)
+- Reusable product display component
+- Features:
+  - Product image
+  - Name and price
+  - Favorite toggle
+  - Horizontal/Vertical layout options
+
+### 5. API Integration
+- Base URL: https://itireact-native-day3.vercel.app/
+- Endpoints:
+  - Products list
+  - Welcome images for splash screen
+
+### 6. Styling
+- Clean, modern UI design
+- Consistent color scheme:
+  - Primary background: White
+  - Accent colors: Black
+  - Text: Black/Gray
+  - Buttons: Black with white text
+
+### 7. Features & Functionality
+1. Product Management:
+   - Browse products
+   - View product details
+   - Search products
+   - Filter by categories
+
+2. Favorites System:
+   - Add/remove favorites
+   - View favorites list
+   - Persistent storage
+   - Badge count indicator
+
+3. Shopping Cart:
+   - Add/remove items
+   - Adjust quantities
+   - Calculate total
+   - Badge count indicator
+   - Checkout process
+
+4. Navigation:
+   - Bottom tab navigation
+   - Stack navigation for details
+   - Custom headers
+   - Smooth transitions
+
+### 8. State Management
+- Context API for global state
+- Local state for component-specific data
+- Persistent storage for cart and favorites
+
+### 9. User Interface
+- Responsive design
+- Touch-friendly controls
+- Loading states
+- Error handling
+- Smooth animations
+
+### 10. Performance Considerations
+- Optimized image loading
+- Efficient list rendering
+- Proper state management
+- Minimal re-renders
+
+This documentation provides a comprehensive overview of the application's structure, features, and functionality. Each component and screen is designed to work together to create a seamless shopping experience for users. 
